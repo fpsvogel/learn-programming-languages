@@ -355,6 +355,126 @@ These cover most things. Since the books they list are not all up to date, I lis
 - [ ] [4clojure](https://4clojure.oxal.org/)
 - [ ] [Clojure Brain Teasers](https://pragprog.com/titles/mmclobrain/clojure-brain-teasers/)
 
+<!--
+
+## Java
+
+**Why:** Java is everywhere.
+**Doubt:** where to begin…
+
+### IDE
+
+- [VS Code Extension Pack for Java](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-java-pack)
+- [IntelliJ IDEA Community Edition](https://www.jetbrains.com/idea/download) if VS Code turns out to be annoyingly limited
+
+### Basics
+
+- [Modern Java](https://javabook.mccue.dev/)
+- [Core Java for the Impatient](https://horstmann.com/javaimpatient/)
+- [Effective Java](https://www.oreilly.com/library/view/effective-java-3rd/9780134686097/)
+
+### Functional programming
+
+- [Functional Programming in Java](https://pragprog.com/titles/vsjava2e/functional-programming-in-java-second-edition/)
+- [Modern Java in Action](https://www.manning.com/books/modern-java-in-action)
+- [Data-Oriented Programming in Java](https://www.manning.com/books/data-oriented-programming-in-java)
+
+### Spring
+
+- [Spring Quickstart Guide](https://spring.io/quickstart)
+- [Spring Start Here](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit) and maybe [other books](https://javarevisited.blogspot.com/2013/03/5-good-books-to-learn-spring-framework-mvc-java-programmer.html)
+- [Spring Guides](https://spring.io/guides)
+- [Spring Documentation](https://docs.spring.io/spring-framework/reference/)
+
+### Concurrency
+
+- [Java Concurrency in Practice](https://jcip.net/)
+- Virtual threads: [docs](https://docs.oracle.com/en/java/javase/21/core/virtual-threads.html), [tutorial](https://rockthejvm.com/articles/the-ultimate-guide-to-java-virtual-threads)
+
+### Java changes by version
+
+- [Java 10-24 Cheat Sheet](https://www.happycoders.eu/wp-content/uploads/2025/03/java-versions-cheat-sheet-happycoders.eu-v24.0.pdf)
+- [Oracle - Java Language Changes by Release](https://docs.oracle.com/en/java/javase/24/language/java-language-changes-release.html#GUID-6459681C-6881-45D8-B0DB-395D1BD6DB9B)
+- [Wikipedia - Java version history](https://en.wikipedia.org/wiki/Java_version_history)
+- [The Java Version Almanac](https://javaalmanac.io/)
+
+### Full-stack frameworks
+
+Analogous to C#'s Blazor.
+
+- [Flavour](https://frequal.com/Flavour/book.html)
+- [Vaadin](https://github.com/vaadin)
+- [OpenXava](https://github.com/openxava/openxava)
+- [JUI](https://github.com/mwzero/jui)
+
+### Advent of Code utilities
+
+- [github.com/dave-burke/advent-of-code-java-starter](https://github.com/dave-burke/advent-of-code-java-starter)
+- [github.com/Together-Java/AdventOfCode](https://github.com/Together-Java/AdventOfCode)
+- [github.com/thermoweb/aoc-java-template](https://github.com/thermoweb/aoc-java-template)
+- [github.com/Viinyard/adventofcode-template](https://github.com/Viinyard/adventofcode-template)
+
+## C#
+
+**Why:** it's like Java but less crusty.
+**Doubt:** Microslop.
+
+### Other lists
+
+Maybe look through these other lists. In the first two, skip the first two sections to see the actual recs.
+
+- [C# and .NET](https://kerrick.blog/articles/2025/25-books-csharp-dotnet-front-matter/)
+- [ASP.NET Core and Blazor](https://kerrick.blog/articles/2025/24-books-asp-net-blazor-front-matter/)
+- https://github.com/andrew/ultimate-awesome#c-lists-1
+
+### IDE
+
+- [C# Dev Kit VS Code extension](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csdevkit)
+- [Rider](https://www.jetbrains.com/rider/download) if VS Code turns out to be annoyingly limited
+
+### Books, etc.
+
+- [C# Player's Guide](https://csharpplayersguide.com/) (6th edition coming Nov. 2025)
+- [Pro C#](https://www.amazon.com/Pro-NET-Foundational-Principles-Programming/dp/1484278682) Ch. 1–18
+- [C# in a Nutshell](https://www.albahari.com/nutshell) for reference
+- [A discussion of what constitute C# fundamentals](https://www.reddit.com/r/csharp/comments/1kcwlha/am_i_missing_the_fundamentals)
+
+### ASP.NET Core
+
+- [Official ASP.NET Core MVC tutorial](https://learn.microsoft.com/en-us/aspnet/core/tutorials/first-mvc-app/start-mvc?tabs=visual-studio-code)
+- [Build web apps with ASP.NET Core for beginners](https://learn.microsoft.com/en-us/training/paths/aspnet-core-web-app/)
+- [ASP.NET Core in Action](https://www.manning.com/books/asp-net-core-in-action-third-edition)
+
+### Concurrency
+
+- [Concurrency in C# Cookbook](https://stephencleary.com/book)
+- [Deep .NET: Writing async/await from scratch in C#](https://youtu.be/R-z2Hv-7nxk?si=b7MALNRGnUWa32w9)
+
+### Misc.
+
+- [Dependency Injection Principles, Practices, and Patterns](https://www.manning.com/books/dependency-injection-principles-practices-patterns)
+- [ASP.NET Core Reimagined with htmx](https://aspnet-htmx.com)
+
+### Projects
+
+- [Advent of Ruby](https://github.com/fpsvogel/advent_of_ruby) (CLI app) but in C#
+  - ANSI colors/styles library:
+    - https://github.com/meep-tech/ansi-cs
+    - https://github.com/riezebosch/crayon
+    - https://github.com/WilliamRagstad/ANSIConsole
+  - CLI app framework:
+    - System.CommandLine:
+      - https://learn.microsoft.com/en-us/dotnet/standard/commandline/
+      - https://www.ottorinobruni.com/building-powerful-console-app-in-csharp-with-dotnet-and-system-commandline/
+    - https://github.com/dotmake-build/command-line
+    - https://github.com/Tyrrrz/CliFx
+    - https://github.com/Cysharp/ConsoleAppFramework
+- [WikiStumble](https://github.com/fpsvogel/wiki-stumble) in ASP.NET
+- Nearly infinite real-time multiplayer peg solitaire, inspired by similar One Million Checkboxes, [Game of Life](https://andersmurphy.com/2025/04/07/clojure-realtime-collaborative-web-apps-without-clojurescript.html), [m3o Multiplayer Minesweeper](https://m3o.xyz/)
+- [ASP.NET Core "Good First Issue"](https://github.com/dotnet/aspnetcore/issues?q=sort%3Aupdated-desc%20is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22)
+
+-->
+
 ## More to come
 
 TODO: Lisp, Prolog, APL
