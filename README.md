@@ -1,7 +1,9 @@
 <!-- omit in toc -->
 ## Learn a bunch of programming languages
 
-Welcome to my zoo of programming languages that I want to try out! I'm unlikely to end up learning more than 10% of what's on here, but mapping it out is part of the fun.
+Welcome to my zoo of programming languages that I want to try out!
+
+I'm unlikely to end up learning more than 10% of what's on here, but mapping it out is part of the fun.
 
 <!-- omit in toc -->
 ## Table of contents
@@ -36,6 +38,12 @@ Welcome to my zoo of programming languages that I want to try out! I'm unlikely 
   - [TypeScript](#typescript)
   - [Ruby](#ruby)
 - [Roc](#roc)
+- [Clojure](#clojure)
+  - [Tools](#tools)
+  - [Other lists](#other-lists-1)
+  - [Books](#books)
+  - [Talks](#talks)
+  - [Exercises](#exercises-2)
 - [More to come](#more-to-come)
 
 ## C
@@ -104,7 +112,7 @@ Welcome to my zoo of programming languages that I want to try out! I'm unlikely 
 
 ## Zig
 
-**Why:** a modernized C is a good idea.
+**Why:** a modernized C is a good idea, and the no-LLMs contribution policy inspires confidence.
 **Doubt:** the syntax is so verbose compared to C.
 
 - [x] [Ziglings](https://codeberg.org/ziglings/exercises#ziglings)
@@ -310,6 +318,42 @@ I probably won't get into this, but I'm saving these just in case.
 - [Roc Zulip Chat](https://roc.zulipchat.com/)
 - [Official site](https://www.roc-lang.org)
 - [Exercism - Roc](https://exercism.org/tracks/roc)
+
+## Clojure
+
+**Why:** it seems to be the most capable Lisp, and (as with Zig) I like the no-LLMs contribution.
+**Doubt:** is it worth learning a JVM language that's not Java?
+
+### Tools
+
+- [Calva](https://calva.io/) for VS Code
+- [FlowStorm](https://www.flow-storm.org/) debugger
+
+### Other lists
+
+These cover most things. Since the books they list are not all up to date, I list books below.
+
+- [An opinionated list of excellent Clojure learning materials](https://gist.github.com/ssrihari/0bf159afb781eef7cc552a1a0b17786f)
+- [Clojure beginner resources](https://gist.github.com/yogthos/be323be0361c589570a6da4ccc85f58f)
+
+### Books
+
+- [ ] [Clojure for the Brave and True](https://www.braveclojure.com/clojure-for-the-brave-and-true/) plus [notes on what a 2nd edition would look like today](https://www.reddit.com/r/Clojure/comments/1rxknpj/comment/ob7sgd6/)
+- [ ] [Don Clojure de La Mancha](https://andros.dev/book/don-clojure-de-la-mancha/1/prologo/) (Spanish)
+- [ ] [Programming Clojure, 4th edition](https://pragprog.com/titles/shcloj4/programming-clojure-fourth-edition/)
+- [ ] [Clojure](https://clojure-book.gitlab.io/book.html)
+- [ ] [Getting Clojure](https://pragprog.com/titles/roclojure/getting-clojure/)
+- [ ] [Elements of Clojure](https://elementsofclojure.com/)
+- [ ] [Clojure, The Essential Reference](https://www.manning.com/books/clojure-the-essential-reference)
+
+### Talks
+
+- [ ] [REPL-driven development (RDD) with Clojure](https://www.youtube.com/watch?v=HZ0hFLXbByw)
+
+### Exercises
+
+- [ ] [4clojure](https://4clojure.oxal.org/)
+- [ ] [Clojure Brain Teasers](https://pragprog.com/titles/mmclobrain/clojure-brain-teasers/)
 
 ## More to come
 
