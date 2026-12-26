@@ -18,6 +18,7 @@ I've gathered these lists into one place mostly in case I want to return to any 
   - [Other lists](#other-lists)
 - [Assembly](#assembly)
 - [Zig](#zig)
+- [Rust](#rust)
 - [Forth](#forth)
 - [Haskell](#haskell)
   - [Community](#community)
@@ -125,6 +126,17 @@ I've gathered these lists into one place mostly in case I want to return to any 
 - [ ] [Working with Strings in Zig](https://pmbanugo.me/blog/zig-working-with-strings)
 - [ ] [Karl Seguin's blog](https://www.openmymind.net/)
 - [ ] Look into other "better C" languages besides Zig: [Odin](https://odin-lang.org/), [Beef](https://www.beeflang.org/), [V](https://vlang.io/), [Jai](https://github.com/Jai-Community/Jai-Community-Library/wiki), [C3](https://c3-lang.org/), [MiniLang](https://github.com/NICUP14/MiniLang), and [others](https://github.com/robertmuth/awesome-low-level-programming-languages) (minus the C++ replacements like Rust, which are too complex for my purposes)
+
+## Rust
+
+- [ ] [The Rust Book](https://doc.rust-lang.org/book/)
+- [ ] [Study maneatingape's performance-optimized Advent of Code solutions](https://www.reddit.com/r/adventofcode/comments/1yj69r1/20152026_548_in_less_than_a_second)
+- [ ] search "best rust books" on Reddit
+
+<!--
+https://github.com/Kobzol/rust-course-fei
+https://www.rustfinity.com
+-->
 
 ## Forth
 
