@@ -1,9 +1,9 @@
 <!-- omit in toc -->
 ## Learn a bunch of programming languages
 
-Welcome to my zoo of programming languages that I want to try out!
+Welcome to my zoo of programming languages that I wanted to learn at one point or another.
 
-I'm unlikely to end up learning more than 10% of what's on here, but mapping it out is part of the fun.
+I've gathered these lists into one place mostly in case I want to return to any of them in the future, but some of them (C currently) I'm actively pursuing or planning to pursue.
 
 <!-- omit in toc -->
 ## Table of contents
