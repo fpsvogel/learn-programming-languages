@@ -5,6 +5,8 @@ Welcome to my zoo of programming languages that I wanted to learn at one point o
 
 I've gathered these lists into one place mostly in case I want to return to any of them in the future, but some of them (C currently) I'm actively pursuing or planning to pursue.
 
+See also [language-specific exercises in my coding challenges list](https://codeberg.org/fpsvogel/coding-challenges#for-a-specific-language).
+
 <!-- omit in toc -->
 ## Table of contents
 
