@@ -19,9 +19,12 @@ See also [language-specific exercises in my coding challenges list](https://code
   - [Misc.](#misc)
   - [Other lists](#other-lists)
 - [Assembly](#assembly)
-- [Zig](#zig)
-- [Rust](#rust)
 - [Forth](#forth)
+- [Scheme](#scheme)
+- [Prolog](#prolog)
+- [BQN (APL-like)](#bqn-apl-like)
+- [Rust](#rust)
+- [Zig](#zig)
 - [Haskell](#haskell)
   - [Community](#community)
   - [Reference, tools](#reference-tools-1)
@@ -47,7 +50,6 @@ See also [language-specific exercises in my coding challenges list](https://code
   - [Books](#books)
   - [Talks](#talks)
   - [Exercises](#exercises-2)
-- [More to come](#more-to-come)
 
 ## C
 
@@ -113,6 +115,55 @@ See also [language-specific exercises in my coding challenges list](https://code
 - [ ] [MARS](https://dpetersanderson.github.io/)
 - [ ] [x86-64 on Exercism](https://exercism.org/tracks/x86-64-assembly)
 
+## Forth
+
+**Why:** Forth is maybe the most straightforward language to implement myself.
+**Doubt:** it's infamously not very readable ("write-only").
+
+- [ ] [Starting FORTH](https://www.forth.com/starting-forth/) or [Easy Forth](https://skilldrick.github.io/easyforth/)
+- [ ] [Thinking Forth](https://thinking-forth.sourceforge.net/)
+- [ ] [Implementing a Forth](https://ratfactor.com/forth/implementing)
+- [ ] Minimal FORTH interpreters: [1](https://news.ycombinator.com/item?id=44193519), [2](https://www.reddit.com/r/Forth/comments/229sl5/comment/cgt6i5p/)
+- [ ] [Fitting a Forth in 512 bytes](https://compilercrim.es/bootstrap/miniforth/)
+- [ ] [Design Decisions in the Forth Kernel](https://www.bradrodriguez.com/papers/moving1.htm)
+- [ ] [Threaded Interpretive Languages: Their Design and Implementation](https://archive.org/details/R.G.LoeligerThreadedInterpretiveLanguagesTheirDesignAndImplementationByteBooks1981)
+- [ ] [Factor](https://factorcode.org/) if I want to explore a "high-level FORTH"
+
+## Scheme
+
+**Why:** it's a way to learn "the Lisp way" without tackling Clojure, which I find daunting.
+
+- [ ] [A Scheme Primer](https://spritely.institute/static/papers/scheme-primer.html)
+- [ ] [The Little Schemer](https://mitpress.mit.edu/9780262560993/the-little-schemer/) and [sequels](https://www.goodreads.com/shelf/show/the-little-schemer-series)
+- [ ] [Structure and Interpretation of Computer Programs](https://sarabander.github.io/sicp/)
+
+## Prolog
+
+**Why:** it's an entirely different paradigm than mainstream languages, so it could teach me new ways of thinking.
+
+- [ ] [SWI-Prolog](https://www.swi-prolog.org/)
+- [ ] [The Simplicity of Prolog](https://bitsandtheorems.com/the-simplicity-of-prolog/)
+- [ ] Other logic languages: [Mercury](https://mercurylang.org/), [Curry](https://www.curry-lang.org/)
+
+## BQN (APL-like)
+
+**Why:** it's supposedly the most beginner-friendly of the concatenative array-based languages, which are another potentially mind-expanding paradigm.
+
+- [ ] [BQN](https://github.com/mlochbaum/BQN)
+- [ ] [Learn BQN](https://learnbqn.com/)
+
+## Rust
+
+**Why:** Rust is increasingly popular, so worth being familiar with.
+
+- [ ] [The Rust Book](https://doc.rust-lang.org/book/)
+- [ ] [Study maneatingape's performance-optimized Advent of Code solutions](https://www.reddit.com/r/adventofcode/comments/1yj69r1/20152026_548_in_less_than_a_second)
+- [ ] search "best rust books" on Reddit
+<!--
+https://github.com/Kobzol/rust-course-fei
+https://www.rustfinity.com
+-->
+
 ## Zig
 
 **Why:** a modernized C is a good idea, and the no-LLMs contribution policy inspires confidence.
@@ -129,35 +180,10 @@ See also [language-specific exercises in my coding challenges list](https://code
 - [ ] [Karl Seguin's blog](https://www.openmymind.net/)
 - [ ] Look into other "better C" languages besides Zig: [Odin](https://odin-lang.org/), [Beef](https://www.beeflang.org/), [V](https://vlang.io/), [Jai](https://github.com/Jai-Community/Jai-Community-Library/wiki), [C3](https://c3-lang.org/), [MiniLang](https://github.com/NICUP14/MiniLang), and [others](https://github.com/robertmuth/awesome-low-level-programming-languages) (minus the C++ replacements like Rust, which are too complex for my purposes)
 
-## Rust
-
-- [ ] [The Rust Book](https://doc.rust-lang.org/book/)
-- [ ] [Study maneatingape's performance-optimized Advent of Code solutions](https://www.reddit.com/r/adventofcode/comments/1yj69r1/20152026_548_in_less_than_a_second)
-- [ ] search "best rust books" on Reddit
-
-<!--
-https://github.com/Kobzol/rust-course-fei
-https://www.rustfinity.com
--->
-
-## Forth
-
-**Why:** because Forth is maybe the most straightforward language to implement myself.
-**Doubt:** it's infamously not very readable ("write-only").
-
-- [ ] [Starting FORTH](https://www.forth.com/starting-forth/) or [Easy Forth](https://skilldrick.github.io/easyforth/)
-- [ ] [Thinking Forth](https://thinking-forth.sourceforge.net/)
-- [ ] [Implementing a Forth](https://ratfactor.com/forth/implementing)
-- [ ] Minimal FORTH interpreters: [1](https://news.ycombinator.com/item?id=44193519), [2](https://www.reddit.com/r/Forth/comments/229sl5/comment/cgt6i5p/)
-- [ ] [Fitting a Forth in 512 bytes](https://compilercrim.es/bootstrap/miniforth/)
-- [ ] [Design Decisions in the Forth Kernel](https://www.bradrodriguez.com/papers/moving1.htm)
-- [ ] [Threaded Interpretive Languages: Their Design and Implementation](https://archive.org/details/R.G.LoeligerThreadedInterpretiveLanguagesTheirDesignAndImplementationByteBooks1981)
-- [ ] [Factor](https://factorcode.org/) if I want to explore a "high-level FORTH"
-
 ## Haskell
 
-**Why:** because it's often recommended for learning FP in its purest form.
-**Doubt:** it seems impractical and full of rabbit holes, e.g. an antiquated standard library and Haskell-specific wizardry in performance optimization.
+**Why:** it's often recommended for learning FP in its purest form.
+**Doubt:** I've dabbled in Haskell before and it's fun but there seem to more rabbit holes the further one goes with it, e.g. an antiquated standard library and Haskell-specific wizardry in performance optimization.
 
 ### Community
 
@@ -271,7 +297,7 @@ I probably won't get into this, but I'm saving these just in case.
 
 ## Elixir
 
-**Why:** because it's a different take on FP: less pure and with unique advantages offered by the BEAM platform. (But these advantages are not yet completely realized, i.e. it's a work in progress, according to the talk [The Soul of Erlang & Elixir](https://www.youtube.com/watch?v=JvBT4XBdoUE).)
+**Why:** it's a different take on FP: less pure and with unique advantages offered by the BEAM platform. (But these advantages are not yet completely realized, i.e. it's a work in progress, according to the talk [The Soul of Erlang & Elixir](https://www.youtube.com/watch?v=JvBT4XBdoUE).)
 **Doubt:** Elixir is geared toward practicality, but my odds of ever using it in the real world are low.
 
 ### Community
@@ -302,7 +328,7 @@ I probably won't get into this, but I'm saving these just in case.
 
 ## Functional programming in non-functional languages
 
-**Why:** because my goal in learning FP is not to switch to a different stack, but to become a better programmer in the languages that I use now.
+**Why:** my goal in learning FP is not to switch to a different stack, but to become a better programmer in the languages that I use now.
 **Doubt:** the result of using functional patterns in non-functional languages may not be better progamming but overengineered and obfuscated code.
 
 ### TypeScript
@@ -488,7 +514,3 @@ Maybe look through these other lists. In the first two, skip the first two secti
 - [ASP.NET Core "Good First Issue"](https://github.com/dotnet/aspnetcore/issues?q=sort%3Aupdated-desc%20is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22)
 
 -->
-
-## More to come
-
-TODO: Lisp, Prolog, APL
