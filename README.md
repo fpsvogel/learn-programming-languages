@@ -67,6 +67,7 @@ See also [language-specific exercises in my coding challenges list](https://code
 - [ ] [C Interfaces and Implementations](http://www.r-5.org/files/books/computers/languages/c/mod/David_R_Hanson-C_Interfaces_and_Implementations-EN.pdf)
 - [ ] [Fluent C](https://www.oreilly.com/library/view/fluent-c/9781492097273/)
 - [ ] [Effective C](https://nostarch.com/effective-c-2nd-edition)
+- [ ] [Makefile Tutorial By Example](https://makefiletutorial.com/)
 
 ### Reference, tools
 
