@@ -119,7 +119,6 @@ See also [language-specific exercises in my coding challenges list](https://code
 ## Forth
 
 **Why:** Forth is maybe the most straightforward language to implement myself.
-**Doubt:** it's infamously not very readable ("write-only").
 
 - [ ] [Starting FORTH](https://www.forth.com/starting-forth/) or [Easy Forth](https://skilldrick.github.io/easyforth/)
 - [ ] [Thinking Forth](https://thinking-forth.sourceforge.net/)
@@ -157,6 +156,8 @@ See also [language-specific exercises in my coding challenges list](https://code
 
 **Why:** Rust is increasingly popular, so worth being familiar with.
 
+**Doubt:** *Is* it worth being familiar with, if I already know C for what little performance-sensitive programming I do?
+
 - [ ] [The Rust Book](https://doc.rust-lang.org/book/)
 - [ ] [Study maneatingape's performance-optimized Advent of Code solutions](https://www.reddit.com/r/adventofcode/comments/1yj69r1/20152026_548_in_less_than_a_second)
 - [ ] search "best rust books" on Reddit
@@ -168,6 +169,7 @@ https://www.rustfinity.com
 ## Zig
 
 **Why:** a modernized C is a good idea, and the no-LLMs contribution policy inspires confidence.
+
 **Doubt:** the syntax is so verbose compared to C.
 
 - [x] [Ziglings](https://codeberg.org/ziglings/exercises#ziglings)
@@ -184,6 +186,7 @@ https://www.rustfinity.com
 ## Haskell
 
 **Why:** it's often recommended for learning FP in its purest form.
+
 **Doubt:** I've dabbled in Haskell before and it's fun but there seem to more rabbit holes the further one goes with it, e.g. an antiquated standard library and Haskell-specific wizardry in performance optimization.
 
 ### Community
@@ -299,6 +302,7 @@ I probably won't get into this, but I'm saving these just in case.
 ## Elixir
 
 **Why:** it's a different take on FP: less pure and with unique advantages offered by the BEAM platform. (But these advantages are not yet completely realized, i.e. it's a work in progress, according to the talk [The Soul of Erlang & Elixir](https://www.youtube.com/watch?v=JvBT4XBdoUE).)
+
 **Doubt:** Elixir is geared toward practicality, but my odds of ever using it in the real world are low.
 
 ### Community
@@ -330,6 +334,7 @@ I probably won't get into this, but I'm saving these just in case.
 ## Functional programming in non-functional languages
 
 **Why:** my goal in learning FP is not to switch to a different stack, but to become a better programmer in the languages that I use now.
+
 **Doubt:** the result of using functional patterns in non-functional languages may not be better progamming but overengineered and obfuscated code.
 
 ### TypeScript
@@ -354,6 +359,7 @@ I probably won't get into this, but I'm saving these just in case.
 ## Roc
 
 **Why:** a *friendly* functional programming language? Yes, please!
+
 **Doubt:** there's a lot of LLM usage in the Roc's development and its community.
 
 - [Roc Zulip Chat](https://roc.zulipchat.com/)
@@ -363,6 +369,7 @@ I probably won't get into this, but I'm saving these just in case.
 ## Clojure
 
 **Why:** it seems to be the most capable Lisp, and (as with Zig) I like the no-LLMs contribution.
+
 **Doubt:** is it worth learning a JVM language that's not Java?
 
 ### Tools
@@ -401,6 +408,7 @@ These cover most things. Since the books they list are not all up to date, I lis
 ## Java
 
 **Why:** Java is everywhere.
+
 **Doubt:** where to begin…
 
 ### IDE
@@ -458,6 +466,7 @@ Analogous to C#'s Blazor.
 ## C#
 
 **Why:** it's like Java but less crusty.
+
 **Doubt:** Microslop.
 
 ### Other lists
